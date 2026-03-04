@@ -1,0 +1,17 @@
+[package]
+name = "apiclient-storage"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+apiclient-core = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+notify = { workspace = true }
+notify-debouncer-mini = { workspace = true }
+rusqlite = { workspace = true }
+chrono = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }

@@ -1,0 +1,36 @@
+[package]
+name = "apiclient-desktop"
+version.workspace = true
+edition.workspace = true
+description = "Git-native API client — desktop application"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# Tauri
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+tauri-plugin-dialog = "2"
+
+# Internal crates
+apiclient-core = { path = "../../../crates/core" }
+apiclient-storage = { path = "../../../crates/storage" }
+apiclient-git = { path = "../../../crates/git" }
+apiclient-execution = { path = "../../../crates/execution" }
+apiclient-security = { path = "../../../crates/security" }
+apiclient-policy = { path = "../../../crates/policy" }
+
+# Shared workspace deps
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+chrono = { workspace = true }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

@@ -1,0 +1,27 @@
+[package]
+name = "apiclient-execution"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+tonic = { version = "0.12", features = ["transport", "tls", "channel"], workspace = true }
+http = "1"
+hostname = "0.4"
+whoami = "1"
+apiclient-core = { workspace = true }
+apiclient-policy = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+reqwest = { workspace = true }
+prost = { workspace = true }
+prost-reflect = { workspace = true }
+prost-types = { workspace = true }
+protox = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+chrono = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+jsonpath-rust = { workspace = true }

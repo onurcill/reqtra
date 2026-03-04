@@ -1,0 +1,8 @@
+[package]
+name = "apiclient-policy"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+apiclient-core = { workspace = true }
+tracing = { workspace = true }

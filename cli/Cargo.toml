@@ -1,0 +1,37 @@
+[package]
+name = "apiclient-cli"
+version.workspace = true
+edition.workspace = true
+description = "Git-native API client — CLI companion for CI/CD and headless execution"
+
+[[bin]]
+name = "apiclient"
+path = "src/main.rs"
+
+[dependencies]
+# Internal crates — shared with desktop
+apiclient-core = { path = "../crates/core" }
+apiclient-storage = { path = "../crates/storage" }
+apiclient-git = { path = "../crates/git" }
+apiclient-execution = { path = "../crates/execution" }
+apiclient-security = { path = "../crates/security" }
+apiclient-policy = { path = "../crates/policy" }
+
+# CLI framework
+clap = { workspace = true }
+
+# Async runtime
+tokio = { workspace = true }
+
+# Serialization
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+# Logging
+tracing = { workspace = true }
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+
+# Utilities
+anyhow = { workspace = true }
+chrono = { workspace = true }
+colored = "2"
